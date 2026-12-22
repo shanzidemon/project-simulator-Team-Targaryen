@@ -1,0 +1,26 @@
+Card Serial : CU-01
+Role        : Customer
+Title       : Customer Dashboard
+Assignee    : Md. Shafin Ahmed (24-59435-3)
+Status      : Done
+Description : Display the Customer Portal overview with account balance,
+              virtual Visa card, reward points, quick actions (Deposit,
+              Withdraw, Transfer Money), cashflow chart, and loan status.
+
+Card Serial : CU-02
+Role        : Customer
+Title       : My Accounts & Deposits
+Assignee    : Md. Shafin Ahmed (24-59435-3)
+Status      : Done
+Description : Allow customers to view active savings and DPS accounts,
+              check available balances, copy account numbers, transfer
+              funds, and open account statements.
+
+Card Serial : CU-03
+Role        : Customer
+Title       : Transaction History (E-Statement)
+Assignee    : Md. Shafin Ahmed (24-59435-3)
+Status      : Done
+Description : Provide a searchable, filterable transaction log (All,
+              Success, Pending, Rejected) showing reference ID, type
+              and channel, particulars, date, amount, and status.
