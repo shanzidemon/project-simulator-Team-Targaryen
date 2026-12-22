@@ -1,0 +1,21 @@
+Project: AIUB Bank Management System
+Module: Branch Manager
+
+Documentation Serial: BM-06
+Trello Card Number: 21
+Feature Name: Approve Branch Transactions
+Current Trello List: Iteration Planning
+
+Trello User Story / Description:
+As a branch manager, I want to approve eligible branch transactions
+
+Implementation Note:
+This file documents the feature assigned to the Branch Manager module.
+The current Trello list above reflects the card's position when the board
+was inspected. It does not claim that the feature is fully implemented
+or tested.
+
+Figma Contribution:
+The assigned team member reported that the Branch Manager UI/UX design
+work is complete. Software implementation and testing status should be
+verified separately.
