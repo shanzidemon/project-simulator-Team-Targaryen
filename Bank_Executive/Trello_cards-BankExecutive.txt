@@ -3,13 +3,19 @@ BANK EXECUTIVE MANAGEMENT
 Team Member: Shohidur Reza Sujon
 
 1. View Bank Executive Dashboard
+   Card Serial : BE-01
+   Status : Done
    Description:
    The Bank Executive can access a personal dashboard to view daily banking activities and important customer account information.
 
 2. Process Cash Deposit
-   Description:
+   Card Serial: BE-02
+   Status : To Do 
+    Description:
    The Bank Executive can process cash deposit requests by accepting money from customers and depositing it into their respective bank accounts.
 
 3. Process Cash Withdrawal
+   Card Serial: BE-03
+   Status : To Do
    Description:
    The Bank Executive can process customer cash withdrawal requests after verifying the customer's identity and checking the available account balance.
